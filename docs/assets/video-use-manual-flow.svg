@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-label="video-draft-studio 工作流">
+  <rect width="1200" height="520" fill="#f7f7f5"/>
+  <text x="70" y="72" font-family="Arial, PingFang SC, sans-serif" font-size="34" font-weight="700" fill="#111">把素材变成一个可以在剪映里继续工作的草稿</text>
+  <text x="72" y="112" font-family="Arial, PingFang SC, sans-serif" font-size="18" fill="#555">不是再造一个复杂编辑器。AI 做初剪，剪映做确认和导出。</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="14" markerHeight="14" refX="10" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#111"/>
+    </marker>
+  </defs>
+
+  <g font-family="Arial, PingFang SC, sans-serif">
+    <rect x="70" y="190" width="170" height="120" rx="18" fill="#ffffff" stroke="#111" stroke-width="2"/>
+    <text x="155" y="238" text-anchor="middle" font-size="24" font-weight="700" fill="#111">素材</text>
+    <text x="155" y="270" text-anchor="middle" font-size="16" fill="#555">视频 / 录屏 / 口播</text>
+
+    <rect x="300" y="190" width="170" height="120" rx="18" fill="#ffffff" stroke="#111" stroke-width="2"/>
+    <text x="385" y="238" text-anchor="middle" font-size="24" font-weight="700" fill="#111">AI 初剪</text>
+    <text x="385" y="270" text-anchor="middle" font-size="16" fill="#555">转写、选段、排序</text>
+
+    <rect x="530" y="190" width="170" height="120" rx="18" fill="#ffffff" stroke="#111" stroke-width="2"/>
+    <text x="615" y="238" text-anchor="middle" font-size="24" font-weight="700" fill="#111">草稿包</text>
+    <text x="615" y="270" text-anchor="middle" font-size="16" fill="#555">时间线、字幕、音频</text>
+
+    <rect x="760" y="190" width="170" height="120" rx="18" fill="#ffffff" stroke="#111" stroke-width="2"/>
+    <text x="845" y="238" text-anchor="middle" font-size="24" font-weight="700" fill="#111">剪映确认</text>
+    <text x="845" y="270" text-anchor="middle" font-size="16" fill="#555">手动调整、预览</text>
+
+    <rect x="990" y="190" width="140" height="120" rx="18" fill="#111" stroke="#111" stroke-width="2"/>
+    <text x="1060" y="238" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">导出</text>
+    <text x="1060" y="270" text-anchor="middle" font-size="16" fill="#d9d9d9">最终视频</text>
+
+    <line x1="250" y1="250" x2="288" y2="250" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <line x1="480" y1="250" x2="518" y2="250" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <line x1="710" y1="250" x2="748" y2="250" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <line x1="940" y1="250" x2="978" y2="250" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)"/>
+  </g>
+
+  <rect x="70" y="380" width="1060" height="64" rx="14" fill="#e8efe6"/>
+  <text x="100" y="420" font-family="Arial, PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#173b22">推荐默认输出：剪辑预览版 + 剪映可调草稿包</text>
+</svg>

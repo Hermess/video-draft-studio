@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-label="输出方式选择">
+  <rect width="1200" height="620" fill="#f7f7f5"/>
+  <text x="70" y="72" font-family="Arial, PingFang SC, sans-serif" font-size="34" font-weight="700" fill="#111">开始剪之前，先确认你想拿到什么</text>
+  <text x="72" y="112" font-family="Arial, PingFang SC, sans-serif" font-size="18" fill="#555">不要让工具替你决定终点。输出方式先说清楚，后面就不会乱。</text>
+
+  <g font-family="Arial, PingFang SC, sans-serif">
+    <rect x="70" y="170" width="320" height="130" rx="18" fill="#fff" stroke="#111" stroke-width="2"/>
+    <text x="100" y="218" font-size="26" font-weight="700" fill="#111">1. 剪辑预览版</text>
+    <text x="100" y="254" font-size="17" fill="#555">先看节奏和内容取舍</text>
+
+    <rect x="440" y="170" width="320" height="130" rx="18" fill="#111" stroke="#111" stroke-width="2"/>
+    <text x="470" y="218" font-size="26" font-weight="700" fill="#fff">2. 剪映草稿包</text>
+    <text x="470" y="254" font-size="17" fill="#d9d9d9">最推荐：可调整、可导出</text>
+
+    <rect x="810" y="170" width="320" height="130" rx="18" fill="#fff" stroke="#111" stroke-width="2"/>
+    <text x="840" y="218" font-size="26" font-weight="700" fill="#111">3. 字幕包</text>
+    <text x="840" y="254" font-size="17" fill="#555">只要字幕稿或 SRT</text>
+
+    <rect x="70" y="350" width="320" height="130" rx="18" fill="#fff" stroke="#111" stroke-width="2"/>
+    <text x="100" y="398" font-size="26" font-weight="700" fill="#111">4. 音频包</text>
+    <text x="100" y="434" font-size="17" fill="#555">旁白、补句、BGM 计划</text>
+
+    <rect x="440" y="350" width="320" height="130" rx="18" fill="#fff" stroke="#111" stroke-width="2"/>
+    <text x="470" y="398" font-size="26" font-weight="700" fill="#111">5. 最终 MP4</text>
+    <text x="470" y="434" font-size="17" fill="#555">确认后再烧字幕和混音</text>
+
+    <rect x="810" y="350" width="320" height="130" rx="18" fill="#fff" stroke="#111" stroke-width="2"/>
+    <text x="840" y="398" font-size="26" font-weight="700" fill="#111">6. 多版本</text>
+    <text x="840" y="434" font-size="17" fill="#555">比如预览 + 剪映草稿</text>
+  </g>
+</svg>

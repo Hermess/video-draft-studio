@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-label="长视频剪短效果">
+  <rect width="1200" height="620" fill="#f7f7f5"/>
+  <text x="70" y="72" font-family="Arial, PingFang SC, sans-serif" font-size="34" font-weight="700" fill="#111">长视频剪短，不是压缩，是重新组织</text>
+  <text x="72" y="112" font-family="Arial, PingFang SC, sans-serif" font-size="18" fill="#555">把观众不需要承受的部分拿掉，留下清楚、有节奏、能看完的版本。</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="14" markerHeight="14" refX="10" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#111"/>
+    </marker>
+  </defs>
+
+  <g font-family="Arial, PingFang SC, sans-serif">
+    <rect x="70" y="175" width="220" height="270" rx="20" fill="#fff" stroke="#111" stroke-width="2"/>
+    <text x="180" y="230" text-anchor="middle" font-size="28" font-weight="700" fill="#111">长视频</text>
+    <text x="180" y="270" text-anchor="middle" font-size="18" fill="#555">培训 / 会议 / 旅行</text>
+    <text x="180" y="305" text-anchor="middle" font-size="18" fill="#555">素材多</text>
+    <text x="180" y="335" text-anchor="middle" font-size="18" fill="#555">重复多</text>
+    <text x="180" y="365" text-anchor="middle" font-size="18" fill="#555">节奏散</text>
+
+    <line x1="310" y1="310" x2="410" y2="310" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+    <rect x="435" y="170" width="220" height="280" rx="20" fill="#111" stroke="#111" stroke-width="2"/>
+    <text x="545" y="230" text-anchor="middle" font-size="28" font-weight="700" fill="#fff">AI 选择</text>
+    <text x="545" y="270" text-anchor="middle" font-size="18" fill="#d9d9d9">去重复</text>
+    <text x="545" y="305" text-anchor="middle" font-size="18" fill="#d9d9d9">保留关键点</text>
+    <text x="545" y="340" text-anchor="middle" font-size="18" fill="#d9d9d9">重排结构</text>
+    <text x="545" y="375" text-anchor="middle" font-size="18" fill="#d9d9d9">输出草稿包</text>
+
+    <line x1="675" y1="310" x2="775" y2="310" stroke="#111" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+    <rect x="800" y="145" width="300" height="110" rx="18" fill="#fff" stroke="#111" stroke-width="2"/>
+    <text x="950" y="193" text-anchor="middle" font-size="25" font-weight="700" fill="#111">精华浓缩版</text>
+    <text x="950" y="226" text-anchor="middle" font-size="17" fill="#555">一条 5-10 分钟</text>
+
+    <rect x="800" y="285" width="300" height="110" rx="18" fill="#fff" stroke="#111" stroke-width="2"/>
+    <text x="950" y="333" text-anchor="middle" font-size="25" font-weight="700" fill="#111">短视频切片版</text>
+    <text x="950" y="366" text-anchor="middle" font-size="17" fill="#555">多条 60-90 秒</text>
+
+    <rect x="800" y="425" width="300" height="110" rx="18" fill="#fff" stroke="#111" stroke-width="2"/>
+    <text x="950" y="473" text-anchor="middle" font-size="25" font-weight="700" fill="#111">故事重剪版</text>
+    <text x="950" y="506" text-anchor="middle" font-size="17" fill="#555">一条有情绪的短片</text>
+  </g>
+</svg>

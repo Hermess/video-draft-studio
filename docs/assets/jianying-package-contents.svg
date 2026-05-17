@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-label="剪映导入包内容">
+  <rect width="1200" height="620" fill="#f7f7f5"/>
+  <text x="70" y="72" font-family="Arial, PingFang SC, sans-serif" font-size="34" font-weight="700" fill="#111">剪映导入包里有什么</text>
+  <text x="72" y="112" font-family="Arial, PingFang SC, sans-serif" font-size="18" fill="#555">一个包，就是一个可以人工确认的视频草稿。</text>
+
+  <g font-family="Arial, PingFang SC, sans-serif">
+    <rect x="70" y="165" width="1060" height="350" rx="22" fill="#fff" stroke="#111" stroke-width="2"/>
+    <text x="110" y="222" font-size="25" font-weight="700" fill="#111">jianying_import_package/</text>
+
+    <text x="130" y="282" font-size="22" fill="#111">FCPXML  *_jianying_import.fcpxml</text>
+    <text x="485" y="282" font-size="18" fill="#555">先导入剪映，生成可编辑时间线</text>
+
+    <text x="130" y="334" font-size="22" fill="#111">PREVIEW  preview.mp4</text>
+    <text x="485" y="334" font-size="18" fill="#555">用来对照 AI 初剪效果</text>
+
+    <text x="130" y="386" font-size="22" fill="#111">SRT  master.srt / subtitle_draft.srt</text>
+    <text x="485" y="386" font-size="18" fill="#555">单独导入，字幕保持可编辑</text>
+
+    <text x="130" y="438" font-size="22" fill="#111">AUDIO  voiceover.mp3 / bgm.mp3</text>
+    <text x="485" y="438" font-size="18" fill="#555">旁白和音乐，独立音轨可调整</text>
+
+    <text x="130" y="490" font-size="22" fill="#111">GUIDE  JIANying_IMPORT_README.md</text>
+    <text x="485" y="490" font-size="18" fill="#555">按步骤导入，不需要猜</text>
+  </g>
+</svg>
