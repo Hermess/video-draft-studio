@@ -4,9 +4,23 @@
 
 set -e
 
-REPO_DIR="$HOME/Developer/video-use"
+REPO_URL="${VIDEO_DRAFT_STUDIO_REPO_URL:-https://github.com/Hermess/video-draft-studio.git}"
+REPO_DIR="${VIDEO_DRAFT_STUDIO_HOME:-$HOME/Developer/video-use}"
 
 echo "=== video-draft-studio（视频草稿工作台）Mac 安装 ==="
+
+mkdir -p "$(dirname "$REPO_DIR")"
+if [ ! -d "$REPO_DIR/.git" ]; then
+    echo "📦 下载技能包到 $REPO_DIR ..."
+    command -v git >/dev/null 2>&1 || {
+        echo "缺少 git。请先安装 Xcode Command Line Tools: xcode-select --install"
+        exit 1
+    }
+    git clone "$REPO_URL" "$REPO_DIR"
+else
+    echo "📦 更新已有技能包..."
+    git -C "$REPO_DIR" pull --ff-only || true
+fi
 
 cd "$REPO_DIR"
 

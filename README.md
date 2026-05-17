@@ -30,7 +30,7 @@ Drop raw footage in a folder, chat with Claude Code, get `final.mp4` back. Works
 Paste into Claude Code, Codex, Hermes, Openclaw, or any agent with shell access:
 
 ```text
-Set up video-draft-studio from https://github.com/browser-use/video-use for me.
+Set up video-draft-studio from https://github.com/Hermess/video-draft-studio for me.
 
 Read install.md first to install this repo, wire up ffmpeg and the Jianying FCPXML handoff, register the skill with whichever agent you're running under, and set up the Doubao speech credentials — ask me to paste missing values when you need them. Then read SKILL.md for daily usage, and always read helpers/ because that's where the editing scripts live. After install, don't transcribe anything on your own — just tell me it's ready and wait for me to drop footage into a folder.
 ```
@@ -56,11 +56,17 @@ Before cutting, the agent should confirm what you want back: preview only, Jiany
 
 ## Manual install
 
+Fast macOS install:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/Hermess/video-draft-studio/main/install-mac.sh | bash
+```
+
 If you'd rather do it by hand:
 
 ```bash
 # 1. Clone and symlink into your agent's skills directory
-git clone https://github.com/browser-use/video-use ~/Developer/video-use
+git clone https://github.com/Hermess/video-draft-studio.git ~/Developer/video-use
 ln -sfn ~/Developer/video-use ~/.claude/skills/video-draft-studio        # Claude Code
 ln -sfn ~/Developer/video-use ~/.claude/skills/video-use                 # legacy alias
 # ln -sfn ~/Developer/video-use ~/.codex/skills/video-draft-studio       # Codex
